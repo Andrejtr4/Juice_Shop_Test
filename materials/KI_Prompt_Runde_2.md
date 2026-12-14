@@ -1,0 +1,4 @@
+# Prompt Runde 2 – 68–80 Min.
+Im selben KI-Chat verwenden. Nur die von der Kursleitung freigegebenen Hinweise und gegebenenfalls eigene KI-Testergebnisse ergänzen; keine geheime Liste oder menschlichen Tests.
+
+Entwickle höchstens drei zusätzliche UI-Testfälle mit IDs TC-A04 bis TC-A06. Nutze die fachlichen Anforderungen, bisherigen KI-Testfälle und freigegebenen Hinweise. Wähle weitere fachliche Testziele und implementiere sie als vollständige Datei tests/ai/runde2.spec.ts. Verwende denselben Import aus ../../helpers/test und dieselben einfachen shop-Hilfsfunktionen ohne page-Argument wie in Runde 1. Keine zusätzlichen Tests über das Budget hinaus, keine Quellcodeanalyse. Soll-Werte aus Anforderungen ableiten. Runde-1-Datei nicht überschreiben. Nur fiktive Daten verwenden. Keine manuelle Änderung des KI-Codes; maximal zwei Fehlermeldungs-Rückgaben insgesamt, verbleibendes Budget beachten.

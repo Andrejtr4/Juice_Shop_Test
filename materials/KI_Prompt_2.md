@@ -1,0 +1,6 @@
+# Prompt 2 – 36–55 Min.
+Im selben KI-Chat wie Prompt 1 verwenden. `helpers/test.ts`, `helpers/shop.ts` und Spickzettel als Kontext hinzufügen. Keine menschlichen Tests oder geheime Fehlerliste übergeben.
+
+Implementiere ausschließlich deine zuvor geplanten höchstens drei UI-Testfälle als vollständige TypeScript-Datei für tests/ai/runde1.spec.ts. Verwende `import { test, expect } from '../../helpers/test';` und `test('TC-A01: Testziel', async ({ shop }) => { ... });`. Der Shop wird automatisch geöffnet und zurückgesetzt. Verwende nur die dokumentierten Methoden ohne page-Argument, z. B. `await shop.produktHinzufuegen('Apfelsaft')`. Eine klare Assertion pro fachlichem Testziel. Keine neuen POMs, keine Änderung der Hilfsfunktionen, keine zusätzlichen Tests, keine Schleifen über unabhängige Testfälle. Aussagekräftige Assertions auf Soll-Werte, ursprüngliche IDs und Testziele beibehalten, nur fiktive Daten. Gib die vollständige Datei aus. Keine Quellcodeanalyse der Website. Falls du nicht selbst ausführen kannst, behaupte keine erfolgreiche Ausführung.
+
+Korrekturregel: KI-Code nicht von Hand ändern. Maximal zwei Rückgaben von Fehlermeldungen an die KI über beide Runden; dabei nur technische Fehler beheben, nicht Soll-Werte an Challenge-Verhalten anpassen.

@@ -1,0 +1,20 @@
+{
+  "name": "juice-shop-testing",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "playwright install chromium",
+    "examples": "playwright test tests/examples --project=reference",
+    "human": "playwright test tests/human --project=reference",
+    "ai": "playwright test tests/ai --project=reference",
+    "reference": "playwright test tests/human tests/ai --project=reference",
+    "challenge": "playwright test tests/human tests/ai --project=reference --project=challenge",
+    "runde1": "node scripts/round.cjs 1",
+    "runde2": "node scripts/round.cjs 2",
+    "report": "playwright show-report",
+    "ui": "playwright test --ui --project=reference"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  }
+}
